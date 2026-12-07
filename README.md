@@ -55,6 +55,7 @@ Runs the database and validation tests.
 | **F.** Traffic plan: GBP, schema, keywords, speed, analytics | [docs/07-traffic-plan.md](docs/07-traffic-plan.md) |
 | Free hosting with working forms (Cloudflare Workers + D1 SQLite) | [docs/08-hosting.md](docs/08-hosting.md) |
 | The website (21 pages) | [site/src/](site/src/) |
+| Social video uploader (YouTube Shorts, Facebook, Facebook Reels, Instagram Reels) | [social-uploader/](social-uploader/) |
 
 ## How the site is built
 
